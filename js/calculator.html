@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Simple Calculator</h2>
+
+First Number: <input id="n1"><br><br>
+Second Number: <input id="n2"><br><br>
+
+<button onclick="calc()">Calculate</button>
+
+<p id="res"></p>
+
+<script>
+function calc() {
+    let a = Number(document.getElementById("n1").value);
+    let b = Number(document.getElementById("n2").value);
+
+    let result = "Addition = " + (a + b) +
+                 "<br>Subtraction = " + (a - b) +
+                 "<br>Multiplication = " + (a * b) +
+                 "<br>Division = " + (a / b);
+
+    document.getElementById("res").innerHTML = result;
+}
+</script>
+
+</body>
+</html>

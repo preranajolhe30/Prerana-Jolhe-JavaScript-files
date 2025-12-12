@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Registration Form</h2>
+
+Email: <br>
+<input type="email" id="email"><br><br> 
+
+Password: <br>
+<input type="password" id="pass1"><br><br> 
+
+Confirm Password: <br>
+<input type="password" id="pass2"><br><br>
+
+<button onclick="register()">Register</button>
+
+<p id="msg"></p>
+
+<script>
+function register() {
+    let email = document.getElementById("email").value;
+    let p1 = document.getElementById("pass1").value;
+    let p2 = document.getElementById("pass2").value;
+    let msg = document.getElementById("msg");
+
+    if (email === "" || p1 === "" || p2 === "") {
+        msg.innerText = "Please fill all fields";
+        msg.style.color = "red";
+    }
+    else if (p1 !== p2) {
+        msg.innerText = "Passwords do not match";
+        msg.style.color = "red";
+    }
+    else {
+        msg.innerText = "Registration Successful!";
+        msg.style.color = "green";
+    }
+}
+</script>
+
+</body>
+</html>
+
+

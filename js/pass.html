@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body {
+        text-align: center; 
+    }
+</style>
+</head>
+<body>
+
+<h3>Simple Password Check</h3>
+
+<input type="password" id="pass" placeholder="Enter Password" onkeyup="checkPass()">
+<p id="msg"></p>
+
+<script>
+function checkPass() {
+    let p = document.getElementById("pass").value;
+    let m = document.getElementById("msg");
+
+    if (p.length >= 6) {
+        m.innerText = "Valid Password";
+        m.style.color = "green";
+    } else {
+        m.innerText = "Invalid Password (min 6 characters)";
+        m.style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>
